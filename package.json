@@ -1,0 +1,30 @@
+{
+  "name": "veida-prompt-lint",
+  "version": "0.1.0",
+  "description": "Unlimited free AI image generator. Zero-dependency static linter for AI image generation prompts, invariant-preserving photo edit instructions, and MCP JSON-RPC envelopes.",
+  "type": "module",
+  "bin": {
+    "veida-prompt-lint": "./bin/veida-prompt-lint.mjs"
+  },
+  "exports": {
+    ".": "./src/linter.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/linter.test.mjs"
+  },
+  "keywords": [
+    "ai-image-generation",
+    "prompt-engineering",
+    "prompt-linter",
+    "photo-editing",
+    "mcp",
+    "cli",
+    "sarif"
+  ],
+  "license": "MIT",
+  "homepage": "https://veida.ai/image/chatgpt-image-editor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kirandai/veida-prompt-lint.git"
+  }
+}
